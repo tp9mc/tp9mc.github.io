@@ -1,9 +1,9 @@
 {
  "last_success": {
-  "style-hub": "2026-12-03T02:37:01Z",
-  "moda-market": "2026-12-03T02:37:01Z",
-  "trend-api": "2026-12-03T02:37:01Z"
+  "style-hub": "2026-12-04T04:31:26Z",
+  "moda-market": "2026-12-04T04:31:26Z",
+  "trend-api": "2026-12-04T04:31:26Z"
  },
- "runs_total": 784,
+ "runs_total": 785,
  "runs_failed": 43
 }
