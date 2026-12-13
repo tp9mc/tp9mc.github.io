@@ -1,128 +1,128 @@
 {
- "run_id": "20261212-183049",
- "ts": "2026-12-12T18:30:49Z",
- "duration_s": 2.16,
+ "run_id": "20261213-090929",
+ "ts": "2026-12-13T09:09:29Z",
+ "duration_s": 2.62,
  "sources": {
   "style-hub": {
    "ok": true,
    "outage": false,
-   "offers": 506,
-   "discovered": 506,
-   "requests": 507,
+   "offers": 505,
+   "discovered": 505,
+   "requests": 506,
    "http_errors": 0,
    "parse_errors": 0,
-   "field_errors": 13,
+   "field_errors": 4,
    "blocked": 0,
    "retries": 0,
    "success_rate": 1.0,
-   "avg_latency_ms": 16.44,
-   "p95_latency_ms": 8.86,
-   "duration_s": 1.07,
-   "pages_per_min": 28510.8,
+   "avg_latency_ms": 21.34,
+   "p95_latency_ms": 13.2,
+   "duration_s": 1.46,
+   "pages_per_min": 20727.3,
    "field_completeness": {
     "title": 1.0,
-    "price": 0.9743,
-    "brand": 0.8696,
+    "price": 0.9921,
+    "brand": 0.8693,
     "category": 1.0,
-    "color": 0.751,
+    "color": 0.7564,
     "in_stock": 1.0
    },
-   "last_success": "2026-12-12T18:30:49Z"
+   "last_success": "2026-12-13T09:09:29Z"
   },
   "moda-market": {
    "ok": true,
    "outage": false,
-   "offers": 398,
+   "offers": 395,
    "discovered": 406,
    "requests": 427,
    "http_errors": 3,
    "parse_errors": 0,
-   "field_errors": 16,
-   "blocked": 5,
+   "field_errors": 14,
+   "blocked": 8,
    "retries": 0,
-   "success_rate": 0.9813,
-   "avg_latency_ms": 18.02,
-   "p95_latency_ms": 8.7,
-   "duration_s": 1.09,
-   "pages_per_min": 23563.8,
+   "success_rate": 0.9742,
+   "avg_latency_ms": 22.4,
+   "p95_latency_ms": 12.14,
+   "duration_s": 1.15,
+   "pages_per_min": 22256.8,
    "field_completeness": {
     "title": 1.0,
-    "price": 0.9598,
-    "brand": 0.7839,
+    "price": 0.9646,
+    "brand": 0.8076,
     "category": 1.0,
     "color": 0.0,
     "in_stock": 1.0
    },
-   "last_success": "2026-12-12T18:30:49Z"
+   "last_success": "2026-12-13T09:09:29Z"
   },
   "trend-api": {
-   "ok": true,
-   "outage": false,
-   "offers": 315,
-   "discovered": 315,
-   "requests": 9,
+   "ok": false,
+   "outage": true,
+   "offers": 0,
+   "discovered": 0,
+   "requests": 1,
    "http_errors": 0,
-   "parse_errors": 1,
+   "parse_errors": 0,
    "field_errors": 0,
    "blocked": 0,
    "retries": 0,
-   "success_rate": 0.8889,
-   "avg_latency_ms": 0.77,
-   "p95_latency_ms": 0.92,
-   "duration_s": 0.01,
-   "pages_per_min": 70518.3,
+   "success_rate": 1.0,
+   "avg_latency_ms": 1.46,
+   "p95_latency_ms": 1.46,
+   "duration_s": 0.0,
+   "pages_per_min": 40098.7,
    "field_completeness": {
-    "title": 1.0,
-    "price": 1.0,
-    "brand": 0.8349,
-    "category": 1.0,
-    "color": 0.781,
-    "in_stock": 1.0
+    "title": 0.0,
+    "price": 0.0,
+    "brand": 0.0,
+    "category": 0.0,
+    "color": 0.0,
+    "in_stock": 0.0
    },
    "last_success": "2026-12-12T18:30:49Z"
   }
  },
  "coverage": {
-  "sources_active": 3,
+  "sources_active": 2,
   "sources_total": 3,
-  "offers_parsed": 1219,
+  "offers_parsed": 900,
   "categories_covered": 20
  },
  "quality": {
   "field_completeness": {
    "title": 1.0,
-   "price": 0.9762,
-   "brand": 0.8326,
+   "price": 0.98,
+   "brand": 0.8422,
    "category": 1.0,
-   "color": 0.5135,
+   "color": 0.4244,
    "in_stock": 1.0
   },
-  "validation_error_rate": 0.0238
+  "validation_error_rate": 0.02
  },
  "reliability": {
-  "crawl_success_rate": 0.9905,
+  "crawl_success_rate": 0.9882,
   "http_errors": 3,
-  "blocked": 5,
-  "run_uptime": 0.9464
+  "blocked": 8,
+  "run_uptime": 0.9452
  },
  "freshness": {
   "age_hours": {
    "style-hub": 0.0,
    "moda-market": 0.0,
-   "trend-api": 0.0
+   "trend-api": 14.64
   },
-  "fresh_share": 1.0,
+  "fresh_share": 0.6667,
   "sla_hours": 6
  },
  "performance": {
-  "requests": 943,
-  "pages_per_min": 26147.5,
-  "avg_latency_ms": 17.01
+  "requests": 934,
+  "pages_per_min": 21393.8,
+  "avg_latency_ms": 21.8
  },
  "delta": {
-  "new_offers": 14,
-  "removed_offers": 60,
-  "price_changes": 183,
-  "oos_share": 0.0943
+  "new_offers": 9,
+  "removed_offers": 328,
+  "price_changes": 837,
+  "oos_share": 0.0822
  }
 }

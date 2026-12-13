@@ -1,28 +1,50 @@
 {
- "ts": "2026-12-12T18:30:49Z",
+ "ts": "2026-12-13T09:09:29Z",
  "pipeline": {
-  "e2e_s": 2.25,
+  "e2e_s": 2.71,
   "sla_s": 300,
   "sla_ok": true
  },
  "nsm": {
-  "pi_coverage": 0.8011,
-  "pi_competitiveness": 0.3897,
-  "market_coverage": 0.9531
+  "pi_coverage": 0.7056,
+  "pi_competitiveness": 0.4583,
+  "market_coverage": 0.7037
  },
  "parsing": {
-  "offers": 1219,
-  "sources": "3/3",
-  "success_rate": 0.9905,
-  "fresh_share": 1.0,
-  "uptime": 0.9464
+  "offers": 900,
+  "sources": "2/3",
+  "success_rate": 0.9882,
+  "fresh_share": 0.6667,
+  "uptime": 0.9452
  },
  "matching": {
-  "auto_match_rate": 0.8917,
+  "auto_match_rate": 0.8767,
   "precision": 1.0,
-  "recall": 1.0,
-  "f1": 1.0,
-  "queue": 11
+  "recall": 0.9988,
+  "f1": 0.9994,
+  "queue": 24
  },
- "alerts_open": []
+ "alerts_open": [
+  {
+   "ts": "2026-12-13T09:09:29Z",
+   "severity": "serious",
+   "product": "parsing",
+   "code": "source_outage",
+   "text": "Источник trend-api недоступен (maintenance) — данные не обновлены"
+  },
+  {
+   "ts": "2026-12-13T09:09:29Z",
+   "severity": "warning",
+   "product": "parsing",
+   "code": "freshness",
+   "text": "Свежесть вне SLA у источников: trend-api"
+  },
+  {
+   "ts": "2026-12-13T09:09:29Z",
+   "severity": "serious",
+   "product": "shared",
+   "code": "pi_coverage_drop",
+   "text": "Покрытие ценового индекса упало до 70.6%"
+  }
+ ]
 }
