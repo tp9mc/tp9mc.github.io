@@ -1,36 +1,28 @@
 {
- "ts": "2026-12-17T17:57:12Z",
+ "ts": "2026-12-17T22:13:58Z",
  "pipeline": {
-  "e2e_s": 2.72,
+  "e2e_s": 2.8,
   "sla_s": 300,
   "sla_ok": true
  },
  "nsm": {
-  "pi_coverage": 0.8144,
-  "pi_competitiveness": 0.3888,
-  "market_coverage": 0.9835
+  "pi_coverage": 0.8189,
+  "pi_competitiveness": 0.403,
+  "market_coverage": 0.989
  },
  "parsing": {
-  "offers": 1248,
+  "offers": 1255,
   "sources": "3/3",
-  "success_rate": 0.9788,
+  "success_rate": 0.9904,
   "fresh_share": 1.0,
-  "uptime": 0.9457
+  "uptime": 0.9458
  },
  "matching": {
-  "auto_match_rate": 0.863,
+  "auto_match_rate": 0.8629,
   "precision": 1.0,
   "recall": 1.0,
   "f1": 1.0,
-  "queue": 44
+  "queue": 42
  },
- "alerts_open": [
-  {
-   "ts": "2026-12-17T17:57:12Z",
-   "severity": "warning",
-   "product": "parsing",
-   "code": "antibot",
-   "text": "moda-market: 13 страниц с капчой — риск блокировки"
-  }
- ]
+ "alerts_open": []
 }
