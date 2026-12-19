@@ -1,36 +1,50 @@
 {
- "ts": "2026-12-19T00:39:29Z",
+ "ts": "2026-12-19T09:24:27Z",
  "pipeline": {
-  "e2e_s": 2.43,
+  "e2e_s": 2.55,
   "sla_s": 300,
   "sla_ok": true
  },
  "nsm": {
-  "pi_coverage": 0.81,
-  "pi_competitiveness": 0.3855,
-  "market_coverage": 0.9866
+  "pi_coverage": 0.7167,
+  "pi_competitiveness": 0.4527,
+  "market_coverage": 0.7108
  },
  "parsing": {
-  "offers": 1252,
-  "sources": "3/3",
-  "success_rate": 0.9862,
-  "fresh_share": 1.0,
-  "uptime": 0.9461
+  "offers": 902,
+  "sources": "2/3",
+  "success_rate": 0.9914,
+  "fresh_share": 0.6667,
+  "uptime": 0.9449
  },
  "matching": {
-  "auto_match_rate": 0.8658,
+  "auto_match_rate": 0.8814,
   "precision": 1.0,
   "recall": 1.0,
   "f1": 1.0,
-  "queue": 62
+  "queue": 6
  },
  "alerts_open": [
   {
-   "ts": "2026-12-19T00:39:29Z",
+   "ts": "2026-12-19T09:24:27Z",
+   "severity": "serious",
+   "product": "parsing",
+   "code": "source_outage",
+   "text": "Источник trend-api недоступен (maintenance) — данные не обновлены"
+  },
+  {
+   "ts": "2026-12-19T09:24:27Z",
    "severity": "warning",
    "product": "parsing",
-   "code": "antibot",
-   "text": "moda-market: 10 страниц с капчой — риск блокировки"
+   "code": "freshness",
+   "text": "Свежесть вне SLA у источников: trend-api"
+  },
+  {
+   "ts": "2026-12-19T09:24:27Z",
+   "severity": "serious",
+   "product": "shared",
+   "code": "pi_coverage_drop",
+   "text": "Покрытие ценового индекса упало до 71.7%"
   }
  ]
 }
