@@ -1,50 +1,28 @@
 {
- "ts": "2026-12-22T10:27:57Z",
+ "ts": "2026-12-22T19:27:06Z",
  "pipeline": {
-  "e2e_s": 1.22,
+  "e2e_s": 2.85,
   "sla_s": 300,
   "sla_ok": true
  },
  "nsm": {
-  "pi_coverage": 0.5944,
-  "pi_competitiveness": 0.3495,
-  "market_coverage": 0.597
+  "pi_coverage": 0.7956,
+  "pi_competitiveness": 0.3883,
+  "market_coverage": 0.9519
  },
  "parsing": {
-  "offers": 757,
-  "sources": "2/3",
-  "success_rate": 0.9754,
-  "fresh_share": 0.6667,
+  "offers": 1207,
+  "sources": "3/3",
+  "success_rate": 0.9884,
+  "fresh_share": 1.0,
   "uptime": 0.9444
  },
  "matching": {
-  "auto_match_rate": 0.8151,
+  "auto_match_rate": 0.8558,
   "precision": 1.0,
   "recall": 1.0,
   "f1": 1.0,
-  "queue": 19
+  "queue": 29
  },
- "alerts_open": [
-  {
-   "ts": "2026-12-22T10:27:57Z",
-   "severity": "serious",
-   "product": "parsing",
-   "code": "source_outage",
-   "text": "Источник style-hub недоступен (maintenance) — данные не обновлены"
-  },
-  {
-   "ts": "2026-12-22T10:27:57Z",
-   "severity": "warning",
-   "product": "parsing",
-   "code": "freshness",
-   "text": "Свежесть вне SLA у источников: style-hub"
-  },
-  {
-   "ts": "2026-12-22T10:27:57Z",
-   "severity": "serious",
-   "product": "shared",
-   "code": "pi_coverage_drop",
-   "text": "Покрытие ценового индекса упало до 59.4%"
-  }
- ]
+ "alerts_open": []
 }
