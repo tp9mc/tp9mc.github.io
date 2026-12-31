@@ -1,65 +1,65 @@
 {
- "run_id": "20261230-234501",
- "ts": "2026-12-30T23:45:01Z",
- "duration_s": 0.1,
+ "run_id": "20261231-064702",
+ "ts": "2026-12-31T06:47:02Z",
+ "duration_s": 0.12,
  "input": {
-  "offers_in": 1278,
+  "offers_in": 1275,
   "catalog_size": 900,
-  "candidates": 13738,
-  "pairs_scored": 13738
+  "candidates": 14563,
+  "pairs_scored": 14563
  },
  "funnel": {
-  "auto": 1097,
-  "review_new": 39,
-  "no_match": 66,
-  "auto_match_rate": 0.8584,
-  "total_match_rate": 0.892
+  "auto": 1093,
+  "review_new": 60,
+  "no_match": 67,
+  "auto_match_rate": 0.8573,
+  "total_match_rate": 0.8957
  },
  "quality": {
-  "precision_auto": 1.0,
+  "precision_auto": 0.9991,
   "recall": 1.0,
-  "f1": 1.0,
-  "false_match_rate": 0.007,
-  "review_accuracy": 0.975,
-  "golden_set_size": 1278
+  "f1": 0.9995,
+  "false_match_rate": 0.0096,
+  "review_accuracy": 0.95,
+  "golden_set_size": 1275
  },
  "review": {
-  "queue_size": 51,
-  "added": 39,
+  "queue_size": 70,
+  "added": 60,
   "processed": 40,
   "capacity_per_run": 40,
   "backlog_eta_runs": 2,
-  "reviewed_total": 34054
+  "reviewed_total": 34094
  },
  "confidence_hist": {
   "from": 0.5,
   "step": 0.05,
   "buckets": [
-   33,
-   27,
-   15,
-   4,
-   38,
-   82,
-   294,
-   298,
-   246,
-   175
+   31,
+   22,
+   18,
+   6,
+   47,
+   75,
+   259,
+   301,
+   260,
+   189
   ]
  },
  "consolidation": {
-  "matched_offers": 1140,
-  "own_skus_with_offers": 738,
-  "multi_offer_skus": 339
+  "matched_offers": 1142,
+  "own_skus_with_offers": 739,
+  "multi_offer_skus": 340
  },
  "price_index": {
   "coverage": 0.8133,
-  "competitiveness": 0.4003,
-  "avg_gap_pct": 5.28,
+  "competitiveness": 0.3825,
+  "avg_gap_pct": 5.42,
   "comparable_skus": 732
  },
  "performance": {
-  "pairs_per_sec": 137562,
+  "pairs_per_sec": 121824,
   "thresholds": {
    "auto": 0.74,
    "review": 0.5
