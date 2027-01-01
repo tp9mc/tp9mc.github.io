@@ -1,28 +1,28 @@
 {
- "ts": "2026-12-31T23:42:40Z",
+ "ts": "2027-01-01T07:12:35Z",
  "pipeline": {
-  "e2e_s": 2.82,
+  "e2e_s": 3.19,
   "sla_s": 300,
   "sla_ok": true
  },
  "nsm": {
-  "pi_coverage": 0.8144,
-  "pi_competitiveness": 0.3943,
-  "market_coverage": 0.9891
+  "pi_coverage": 0.7911,
+  "pi_competitiveness": 0.3778,
+  "market_coverage": 0.9488
  },
  "parsing": {
-  "offers": 1274,
+  "offers": 1222,
   "sources": "3/3",
-  "success_rate": 0.9884,
+  "success_rate": 0.9863,
   "fresh_share": 1.0,
   "uptime": 0.9463
  },
  "matching": {
-  "auto_match_rate": 0.8579,
-  "precision": 0.9991,
+  "auto_match_rate": 0.8511,
+  "precision": 1.0,
   "recall": 1.0,
-  "f1": 0.9995,
-  "queue": 47
+  "f1": 1.0,
+  "queue": 72
  },
  "alerts_open": []
 }
