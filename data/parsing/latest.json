@@ -1,7 +1,7 @@
 {
- "run_id": "20270101-235014",
- "ts": "2027-01-01T23:50:14Z",
- "duration_s": 2.72,
+ "run_id": "20270102-064344",
+ "ts": "2027-01-02T06:43:44Z",
+ "duration_s": 2.28,
  "sources": {
   "style-hub": {
    "ok": true,
@@ -11,49 +11,49 @@
    "requests": 507,
    "http_errors": 0,
    "parse_errors": 0,
-   "field_errors": 6,
+   "field_errors": 7,
    "blocked": 0,
    "retries": 0,
    "success_rate": 1.0,
-   "avg_latency_ms": 20.21,
-   "p95_latency_ms": 11.39,
-   "duration_s": 1.62,
-   "pages_per_min": 18829.5,
+   "avg_latency_ms": 16.6,
+   "p95_latency_ms": 9.15,
+   "duration_s": 1.06,
+   "pages_per_min": 28765.2,
    "field_completeness": {
     "title": 1.0,
-    "price": 0.9881,
-    "brand": 0.8874,
+    "price": 0.9862,
+    "brand": 0.8577,
     "category": 1.0,
-    "color": 0.7589,
+    "color": 0.7648,
     "in_stock": 1.0
    },
-   "last_success": "2027-01-01T23:50:14Z"
+   "last_success": "2027-01-02T06:43:44Z"
   },
   "moda-market": {
    "ok": true,
    "outage": false,
-   "offers": 404,
+   "offers": 411,
    "discovered": 417,
    "requests": 438,
-   "http_errors": 4,
+   "http_errors": 3,
    "parse_errors": 0,
-   "field_errors": 9,
-   "blocked": 9,
+   "field_errors": 5,
+   "blocked": 3,
    "retries": 0,
-   "success_rate": 0.9703,
-   "avg_latency_ms": 19.46,
-   "p95_latency_ms": 11.18,
-   "duration_s": 1.09,
-   "pages_per_min": 24085.3,
+   "success_rate": 0.9863,
+   "avg_latency_ms": 20.01,
+   "p95_latency_ms": 9.19,
+   "duration_s": 1.21,
+   "pages_per_min": 21676.0,
    "field_completeness": {
     "title": 1.0,
-    "price": 0.9777,
-    "brand": 0.8168,
+    "price": 0.9878,
+    "brand": 0.7883,
     "category": 1.0,
     "color": 0.0,
     "in_stock": 1.0
    },
-   "last_success": "2027-01-01T23:50:14Z"
+   "last_success": "2027-01-02T06:43:44Z"
   },
   "trend-api": {
    "ok": true,
@@ -67,43 +67,43 @@
    "blocked": 0,
    "retries": 0,
    "success_rate": 1.0,
-   "avg_latency_ms": 1.0,
-   "p95_latency_ms": 1.18,
+   "avg_latency_ms": 0.86,
+   "p95_latency_ms": 1.17,
    "duration_s": 0.01,
-   "pages_per_min": 54510.6,
+   "pages_per_min": 62689.6,
    "field_completeness": {
     "title": 1.0,
     "price": 1.0,
-    "brand": 0.8626,
+    "brand": 0.8791,
     "category": 1.0,
     "color": 0.7775,
     "in_stock": 1.0
    },
-   "last_success": "2027-01-01T23:50:14Z"
+   "last_success": "2027-01-02T06:43:44Z"
   }
  },
  "coverage": {
   "sources_active": 3,
   "sources_total": 3,
-  "offers_parsed": 1274,
+  "offers_parsed": 1281,
   "categories_covered": 20
  },
  "quality": {
   "field_completeness": {
    "title": 1.0,
-   "price": 0.9882,
-   "brand": 0.8579,
+   "price": 0.9906,
+   "brand": 0.8415,
    "category": 1.0,
-   "color": 0.5235,
+   "color": 0.523,
    "in_stock": 1.0
   },
-  "validation_error_rate": 0.0118
+  "validation_error_rate": 0.0094
  },
  "reliability": {
-  "crawl_success_rate": 0.9864,
-  "http_errors": 4,
-  "blocked": 9,
-  "run_uptime": 0.9464
+  "crawl_success_rate": 0.9937,
+  "http_errors": 3,
+  "blocked": 3,
+  "run_uptime": 0.9465
  },
  "freshness": {
   "age_hours": {
@@ -116,13 +116,13 @@
  },
  "performance": {
   "requests": 954,
-  "pages_per_min": 21051.9,
-  "avg_latency_ms": 19.68
+  "pages_per_min": 25094.9,
+  "avg_latency_ms": 18.02
  },
  "delta": {
-  "new_offers": 10,
-  "removed_offers": 14,
-  "price_changes": 194,
-  "oos_share": 0.0754
+  "new_offers": 14,
+  "removed_offers": 7,
+  "price_changes": 1230,
+  "oos_share": 0.0921
  }
 }
